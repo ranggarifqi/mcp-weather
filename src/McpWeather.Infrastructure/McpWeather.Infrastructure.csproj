@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\McpWeather.Domain\McpWeather.Domain.csproj" />
+    <ProjectReference Include="..\McpWeather.Application\McpWeather.Application.csproj" />
+  </ItemGroup>
+
+</Project>
